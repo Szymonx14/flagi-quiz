@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Flagi</string>
+    <string name="polecenie">Select colours which are not in polish flag</string>
+</resources>
