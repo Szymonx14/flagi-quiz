@@ -2,4 +2,5 @@
 <resources>
     <string name="app_name">Flagi</string>
     <string name="polecenie">Wybierz kolory ktorych nie ma na fladze Polski</string>
+    <string name="komunikat">"nie ruszaj tego koloru"</string>
 </resources>
